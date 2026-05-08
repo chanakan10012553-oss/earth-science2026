@@ -1,0 +1,267 @@
+body {
+    background-color: rgb(61,133,198);
+}
+.no-underline {
+    text-decoration: none; /* เอาเส้นใต้ */
+    color: rgb(255, 255, 255);
+    font-family:th sarabunPSK ;       
+}
+.m1 {
+    font-family:th sarabunPSK ; 
+    color: rgb(255, 255, 255); 
+}
+.o3 {
+    font-family: "th sarabunPSK", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+}
+.o3 .highlight {
+    font-size: 24px;}
+
+    .img01 {
+    display: block;   /* ทำให้ img เป็น block element */
+    margin: 0 auto;   /* ทำให้ภาพอยู่ตรงกลาง */
+}
+
+
+
+.rt  {
+  text-align:center; /* จัดภาพให้อยู่กึ่งกลางแนวนอน */
+}
+
+.rt img {
+  width: 350px;   /* กำหนดความกว้างรูป */
+  height: auto;   /* ให้สัดส่วนไม่เพี้ยน */
+}
+/* แถบเมนู */
+.box0001 {
+    width: 100%;
+    height: 60px;
+    background-color: rgba(7, 55, 99);
+    font-family:th sarabunPSK ;
+    color: white;
+    padding: 15px 20px;   /* padding ซ้ายเพิ่ม 20px */
+    text-align: left;     /* ชิดซ้าย */
+}
+
+.box0002 {
+    width: 100%;
+    height: 45px;
+    background-color: rgb(11,83,148);
+    display: flex;              /* จัดลิงก์ให้อยู่แนวนอน */
+    align-items: center;        /* จัดตรงกลางแนวตั้ง */
+    justify-content: flex-start;/* ชิดซ้าย */
+    gap: 20px;                  /* ระยะห่างระหว่างลิงก์ */
+    padding-left: 20px;         /* ระยะเว้นขอบซ้าย */
+    font-family:th sarabunPSK ;
+
+}
+
+.menu-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 8px 12px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.menu-link:hover {
+    background-color: #0b5394;
+    border-radius: 5px;
+}
+
+/* จบ */
+ /* เนื้อหาใน geoloyy */
+.n23 {
+    width: 100%;
+    height: 500px;
+   
+
+    display: flex;
+    justify-content: space-between; /* กระจายกล่อง ซ้าย กลาง ขวา */
+    align-items: center;            /* กึ่งกลางแนวตั้ง */
+    padding: 0 20px;                /* เว้นขอบซ้ายขวา */
+}
+
+.d {
+    display: flex;            /* จัดแนวนอน: ภาพซ้าย ข้อความขวา */
+    align-items: flex-start;  /* ข้อความอยู่ด้านบนของกล่อง */
+    gap: 20px;                /* เว้นระยะระหว่างภาพกับข้อความ */
+    /* background-color: aqua; */
+    padding: 10px;
+    width: 33.3%;
+    height: 400px;}
+.d img {
+    width: 50%;               /* ภาพครึ่งหนึ่งของกล่อง */
+    height: 100%;
+    object-fit: cover;}
+.d .text {
+    width: 50%;               /* ข้อความครึ่งหนึ่งของกล่อง */
+    display: flex;
+    flex-direction: column;   /* จัด h1 บน p */
+    justify-content: flex-start;
+    color: rgb(255, 255, 255);}
+.h {
+    display: flex;            /* จัดแนวนอน: ภาพซ้าย ข้อความขวา */
+    align-items: flex-start;  /* ข้อความอยู่ด้านบนของกล่อง */
+    gap: 20px;                /* เว้นระยะระหว่างภาพกับข้อความ */
+    /* background-color: aqua; */
+    padding: 10px;
+    width: 33.3%;
+    height: 400px;
+}
+.h img {
+    width: 50%;               /* ภาพครึ่งหนึ่งของกล่อง */
+    height: 100%;
+    object-fit: cover;}
+.h .text {
+    width: 50%;               /* ข้อความครึ่งหนึ่งของกล่อง */
+    display: flex;
+    flex-direction: column;   /* จัด h1 บน p */
+    justify-content: flex-start;
+    color: rgb(255, 255, 255);}
+.g {
+    display: flex;            /* จัดแนวนอน: ภาพซ้าย ข้อความขวา */
+    align-items: flex-start;  /* ข้อความอยู่ด้านบนของกล่อง */
+    gap: 20px;                /* เว้นระยะระหว่างภาพกับข้อความ */
+    /* background-color: aquamarine; */
+    padding: 10px;
+    width: 33.3%;
+    height: 400px;
+    color: #ffffff;
+}
+
+.g img {
+    width: 50%;               /* ภาพครึ่งหนึ่งของกล่อง */
+    height: 100%;
+    object-fit: cover;
+}
+
+.g text {
+    width: 50%;               /* ข้อความครึ่งหนึ่งของกล่อง */
+    display: flex;
+    flex-direction: column;   /* จัด h1 บน p */
+    justify-content: flex-start;
+    color: rgb(255, 255, 255);
+}
+/* จบ n23 */
+ /* เรื่ม n24 */
+.n24{
+    width: 100%;
+    height: 500px;
+    /* background-color: aqua; */
+
+    display: flex;
+    justify-content: space-between; /* กระจายกล่อง ซ้าย กลาง ขวา */
+    align-items: center;            /* กึ่งกลางแนวตั้ง */
+    padding: 0 20px;                /* เว้นขอบซ้ายขวา */
+}
+.u {
+    display: flex;            /* จัดแนวนอน: ภาพซ้าย ข้อความขวา */
+    align-items: flex-start;  /* ข้อความอยู่ด้านบนของกล่อง */
+    gap: 20px;                /* เว้นระยะระหว่างภาพกับข้อความ */
+    /* background-color: aquamarine; */
+    padding: 10px;
+    width: 33.3%;
+    height: 400px;
+    color: #ffffff;
+    
+}
+
+
+.u img {
+    width: 50%;               /* ภาพครึ่งหนึ่งของกล่อง */
+    height: 100%;
+    object-fit: cover;
+}
+
+.u .text {
+    width: 50%;               
+    display: flex;
+    flex-direction: column;   /* จัดเรียง h1 บน p */
+    justify-content: flex-start;
+}
+.b22{
+    padding: 0px;
+}
+
+
+
+
+
+.image-box {
+  text-align:center; /* จัดภาพให้อยู่กึ่งกลางแนวนอน */
+}
+
+.image-box img {
+  width: 400px;   /* กำหนดความกว้างรูป */
+  height: auto;   /* ให้สัดส่วนไม่เพี้ยน */
+}
+
+
+
+.image-box .credit {
+  font-size: 12px;   /* ตัวเล็ก */
+  color: #ffffff;       /* สีเทาอ่อน */
+  margin-top: 5px;   /* เว้นช่องนิดเดียวจากรูป */
+  font-style: italic; /* เอียงเล็กน้อย (จะดูเป็นเครดิต) */
+}
+.wow007{
+    width: 100%;
+    height: 500px;
+    
+}
+.wow007 {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: space-between;  
+    align-items: center;             
+    padding: 0 20px;
+    /* background-color: antiquewhite; สีพื้นหลัง */
+}
+
+.wow0078 {
+    display: flex;            
+    justify-content: center;   /* จัดกึ่งกลางแนวนอน */
+    align-items: center;       /* จัดกึ่งกลางแนวตั้ง */
+    padding: 0;                /* เอา padding ออก ถ้าอยากให้ภาพเต็ม */
+    width: 50%;                /* กำหนดความกว้างกล่อง */
+    height: 400px;             /* กำหนดความสูงกล่อง */
+    overflow: hidden;          /* ซ่อนส่วนเกินของภาพ */
+}
+
+.wow0078 img {
+    width: 100%;               /* ขยายเต็มความกว้างกล่อง */
+    height: 100%;              /* ขยายเต็มความสูงกล่อง */
+    object-fit: cover;         /* ครอบภาพเต็มกล่องโดยไม่บิดสัดส่วน */
+}
+
+
+.wow0079 {
+    display: flex;            
+    justify-content: center;   /* จัดกึ่งกลางแนวนอน */
+    align-items: center;       /* จัดกึ่งกลางแนวตั้ง */
+    padding: 0;                /* เอา padding ออก ถ้าอยากให้ภาพเต็ม */
+    width: 50%;                /* กำหนดความกว้างกล่อง */
+    height: 400px;             /* กำหนดความสูงกล่อง */
+    overflow: hidden;          /* ซ่อนส่วนเกินของภาพ */
+}
+.wow0079 img {
+    width: 512px;               /* ขยายเต็มความกว้างกล่อง */
+    height: 410px;              /* ขยายเต็มความสูงกล่อง */
+    object-fit: cover;         /* ครอบภาพเต็มกล่องโดยไม่บิดสัดส่วน */
+}
+
+
+
+
+
+
+
+
+
+
+
+
